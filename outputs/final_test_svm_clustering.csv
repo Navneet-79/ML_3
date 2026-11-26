@@ -1,0 +1,2 @@
+svm_kernel,svm_C,svm_accuracy,cluster_k,cluster_ARI,cluster_NMI
+linear,0.1,0.7803,8,0.3084044624729574,0.47066314163370176

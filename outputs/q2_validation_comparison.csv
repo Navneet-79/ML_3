@@ -1,0 +1,5 @@
+model,condition,parameters,val_accuracy
+MLP,Clean,305290,0.492
+CNN,Clean,288298,0.7842
+MLP,Permuted,305290,0.493
+CNN,Permuted,288298,0.4638

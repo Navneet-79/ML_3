@@ -1,0 +1,5 @@
+encoder,feature_size,val_probe_accuracy
+ae_4,64,0.3244
+ae_16,256,0.3548
+ae_64,1024,0.3684
+denoising_ae,1024,0.3988

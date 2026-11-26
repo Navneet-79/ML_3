@@ -1,0 +1,5 @@
+encoder,test_probe_accuracy
+ae_4,0.3291
+ae_16,0.3449
+ae_64,0.3668
+denoising_ae,0.3995

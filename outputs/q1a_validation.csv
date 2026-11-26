@@ -1,0 +1,3 @@
+model,parameters,clean_val_acc,shifted_val_acc,shift_drop
+Original,305290,0.492,0.3724,0.11959999999999998
+Augmented,305290,0.4558,0.4386,0.017199999999999993
